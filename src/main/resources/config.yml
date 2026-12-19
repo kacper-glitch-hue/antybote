@@ -1,0 +1,9 @@
+# Tekst widoczny na mapie, ktory gracz musi przepisac na czacie
+# (wielkosc liter nie ma znaczenia, tylko litery ASCII bez polskich znakow)
+phrase: "skicube topka"
+# Ile sekund gracz ma na przepisanie
+timeout-seconds: 30
+# Ile blednych odpowiedzi zanim dostanie kicka
+max-failures: 3
+# Czy zapamietywac zweryfikowanych (verified.yml) - nastepnym razem wchodza bez testu
+remember-verified: true

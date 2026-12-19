@@ -1,0 +1,9 @@
+name: AntiBot
+version: ${project.version}
+main: pl.antybot.AntiBotPlugin
+api-version: '1.21'
+description: Weryfikacja graczy mapa z tekstem do przepisania na czacie
+permissions:
+  antybot.bypass:
+    description: Pomija weryfikacje
+    default: op
